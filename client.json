@@ -1,0 +1,16 @@
+{
+  "client_id": "https://adiantium.github.io/ration-oauth/client.json",
+  "client_name": "Рацион",
+  "redirect_uris": [
+    "http://127.0.0.1:38417/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "response_types": [
+    "code"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "scope": "mcp.samokat.showcase:view"
+}
